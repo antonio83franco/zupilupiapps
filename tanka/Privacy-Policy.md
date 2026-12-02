@@ -7,6 +7,7 @@ This privacy policy applies to the Tanka app (hereby referred to as "Application
 The Application shows fuel and EV charging prices from official public sources. To do that, it processes the following information:
 
 *   **Location.** Your device's location is used while you use the Application, to show prices near you. If you turn on automatic mode and connect an OBD adapter, the Application also uses your location while you drive, to find the best-priced station ahead when your tank is low. Location is not used for advertising.
+*   **Car screen (Android Auto and Apple CarPlay).** If you allow "Location while driving", the Application uses your location in the background while it is connected to your car screen and for 20 minutes after it disconnects, to notice when you stop at a fuel station and ask how much you refuelled. Only the refill you confirm is saved; the Application does not keep a trail of where you drove.
 *   **App identifier.** The Application signs you in anonymously with a random identifier, so it can load prices and keep your settings. No name or email is needed.
 *   **Account (optional).** If you create an account, your email address is stored so you can sign in and sync your favourites, cars and reminders across devices.
 *   **How you use the Application.** Searches, filters, the stations you open and the navigation app you choose are used to learn your preferences (for example your usual fuel). Anonymous usage analytics are only collected if you turn them on in Profile → Privacy.
@@ -41,7 +42,7 @@ The Service Provider may disclose User Provided and Automatically Collected Info
 
 **Your Rights and Choices**
 
-*   You can turn location, automatic mode and analytics on or off at any time in Profile → Privacy.
+*   You can turn location, location while driving, automatic mode and analytics on or off at any time in Profile → Privacy.
 *   You can export all your data from Profile → Privacy → Export my data.
 *   You can delete your account and all its data from Profile → Privacy → Delete account and data. This also wipes the data stored on your device.
 *   If you are in the European Economic Area or the UK, you also have the right to access, correct, restrict or object to the processing of your data, and to complain to your data protection authority. Contact the Service Provider at zupilupiapps@gmail.com.
@@ -64,7 +65,7 @@ The Service Provider is concerned about safeguarding the confidentiality of your
 
 This Privacy Policy may be updated from time to time for any reason. The Service Provider will notify you of any changes to the Privacy Policy by updating this page with the new Privacy Policy. You are advised to consult this Privacy Policy regularly for any changes, as continued use is deemed approval of all changes.
 
-This privacy policy is effective as of 2026-10-11
+This privacy policy is effective as of 2026-12-02
 
 **Your Consent**
 
